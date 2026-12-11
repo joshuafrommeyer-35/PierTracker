@@ -1,3 +1,3 @@
-# What brings animals in? (2026-12-09)
+# What brings animals in? (2026-12-10)
 
 Waiting for data: 17 of the 21 days needed before fitting models.
