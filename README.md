@@ -17,7 +17,7 @@ Windows Efficiency mode, models on the otherwise idle Intel GPU, and everything 
 ## Tracking results
 
 <!-- RESULTS:START -->
-_Last updated 2026-12-19 22:00 (Pacific). Tracking since 2026-09-25._ ⚠️ **The tracker hasn't analyzed a frame since 2026-11-07 20:03:20.**
+_Last updated 2026-12-20 22:00 (Pacific). Tracking since 2026-09-25._ ⚠️ **The tracker hasn't analyzed a frame since 2026-11-07 20:03:20.**
 
 | | |
 |---|---|
@@ -157,24 +157,23 @@ Daily numbers: [`results/daily_summary.csv`](results/daily_summary.csv). Learnin
 
 ### Conditions at the pier
 
-**2026-12-19:** water 21.3 °C at ~5 m, **+5.4 °C** vs. normal for the date. Turbidity 0.70 NTU, chlorophyll 0.66 µg/L. El Niño index **+2.7** (El Niño).
+**2026-12-20:** water 21.2 °C at ~5 m, **+5.3 °C** vs. normal for the date. Turbidity 0.66 NTU, chlorophyll 0.60 µg/L. El Niño index **+2.7** (El Niño).
 
 <details><summary>Water temperature chart, and daily conditions for the last 14 days</summary>
 
 ```mermaid
 xychart-beta
     title "Water temperature at the pier vs. normal for the date (°C)"
-    x-axis ["11-20", "11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17", "12-18", "12-19"]
-    y-axis "°C" 14 --> 25
-    line [23.04, 22.8, 22.92, 22.94, 22.92, 22.75, 22.69, 22.73, 22.58, 22.53, 22.58, 22.41, 22.19, 22.1, 21.67, 21.82, 21.79, 21.69, 21.72, 21.72, 21.82, 21.75, 21.61, 21.44, 21.34, 21.32, 21.33, 21.34, 21.24, 21.27]
-    line [17.3, 17.23, 17.17, 17.11, 17.05, 17.0, 16.95, 16.89, 16.84, 16.78, 16.74, 16.69, 16.64, 16.6, 16.55, 16.51, 16.46, 16.42, 16.37, 16.32, 16.27, 16.22, 16.18, 16.13, 16.09, 16.05, 16.01, 15.97, 15.93, 15.9]
+    x-axis ["11-21", "11-22", "11-23", "11-24", "11-25", "11-26", "11-27", "11-28", "11-29", "11-30", "12-01", "12-02", "12-03", "12-04", "12-05", "12-06", "12-07", "12-08", "12-09", "12-10", "12-11", "12-12", "12-13", "12-14", "12-15", "12-16", "12-17", "12-18", "12-19", "12-20"]
+    y-axis "°C" 14 --> 24
+    line [22.8, 22.92, 22.94, 22.92, 22.75, 22.69, 22.73, 22.58, 22.53, 22.58, 22.41, 22.19, 22.1, 21.67, 21.82, 21.79, 21.69, 21.72, 21.72, 21.82, 21.75, 21.61, 21.44, 21.34, 21.32, 21.33, 21.34, 21.24, 21.26, 21.2]
+    line [17.23, 17.17, 17.11, 17.05, 17.0, 16.95, 16.89, 16.84, 16.78, 16.74, 16.69, 16.64, 16.6, 16.55, 16.51, 16.46, 16.42, 16.37, 16.32, 16.27, 16.22, 16.18, 16.13, 16.09, 16.05, 16.01, 15.97, 15.93, 15.9, 15.87]
 ```
 
 _Upper line: this year. Lower line: the 2013–2025 normal for each date._
 
 | Date | Water °C | vs. normal | Turbidity (NTU) | Camera visibility | Chlorophyll (µg/L) | Salinity | Oxygen (mg/L) | pH | Tide range (m) | Animal snapshots |
 |---|---:|---:|---:|---|---:|---:|---:|---:|---:|---:|
-| 2026-12-06 | 21.8 | +5.3 | 0.72 | – | 0.51 | 34.08 | 6.90 | 8.00 | 1.94 | 0 |
 | 2026-12-07 | 21.7 | +5.3 | 0.57 | – | 0.53 | 34.12 | 6.90 | 7.99 | 2.00 | 0 |
 | 2026-12-08 | 21.7 | +5.3 | 0.52 | – | 0.47 | 34.12 | 6.90 | 7.98 | 2.03 | 0 |
 | 2026-12-09 | 21.7 | +5.4 | 0.53 | – | 0.46 | 34.15 | 7.00 | 7.97 | 2.00 | 0 |
@@ -188,6 +187,7 @@ _Upper line: this year. Lower line: the 2013–2025 normal for each date._
 | 2026-12-17 | 21.3 | +5.4 | 0.23 | – | 0.47 | 34.08 | 6.40 | 7.64 | 0.87 | 0 |
 | 2026-12-18 | 21.2 | +5.3 | 0.59 | – | 0.64 | 34.08 | 6.43 | 7.66 | 0.99 | 0 |
 | 2026-12-19 | 21.3 | +5.4 | 0.70 | – | 0.66 | 34.08 | 6.35 | 7.66 | 1.40 | 0 |
+| 2026-12-20 | 21.2 | +5.3 | 0.66 | – | 0.60 | 34.08 | 6.37 | 7.64 | 1.81 | 0 |
 
 Sources: SCCOOS shore station on the pier (water; quality-controlled readings only), NOAA La Jolla tide gauge, NOAA Oceanic Niño Index. Every day: [`results/daily_conditions.csv`](results/daily_conditions.csv); hourly, to join with the hourly sightings: [`results/environment_hourly.csv`](results/environment_hourly.csv).
 
